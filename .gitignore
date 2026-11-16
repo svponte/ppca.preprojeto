@@ -12,3 +12,4 @@ __pycache__/
 .vscode/*
 !.vscode/extensions.json
 artigos/
+temp/

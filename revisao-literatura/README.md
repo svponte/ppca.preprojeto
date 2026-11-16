@@ -12,8 +12,14 @@
 | `consulta-wos.txt` | String de busca final (consulta A), pronta para colar na Pesquisa Avançada |
 | `dados/wos-2026-11-12-savedrecs.bib` | Exportação bruta dos 297 registros (BibTeX, registro completo) |
 | `dados/wos-2026-11-12-triagem.csv` | Planilha de triagem (separador `;`, UTF-8) com a classificação automática e colunas vazias para a decisão |
+| `dados/wos-2026-11-12-triagem-impacto.csv` | Triagem acrescida de citações e FWCI (OpenAlex), impacto do veículo, relevância, pontuação e prioridade A/B/C |
+| `dados/catalogo-pdfs.csv` | Os 105 PDFs obtidos em versão final: Qualis do veículo, fonte da classificação, DOI e caminho em `artigos/` |
+| `triagem-impacto.md` | Método da priorização e lista dos 56 artigos de prioridade A por eixo |
+| `faltantes.md` | Os 7 artigos de prioridade A/B sem versão final obtida |
 | `scripts/parse_wos_bib.py` | Leitor do BibTeX do Web of Science (sem dependências) |
 | `scripts/classificar_wos.py` | Classificação heurística por eixo e subtema; gera o CSV de triagem |
+
+Os PDFs ficam fora do Git, em `artigos/` (no `.gitignore`), separados por estrato Qualis: `artigos/A1/`, `A2/`, `A3/` e `NC/` (veículo sem estrato). Nome padrão: `NNN_ano_autor_titulo.pdf`, em que `NNN` é o rank da triagem. Versões não finais ficam em `artigos/_nao_finais/` e não são citadas.
 
 Reproduzir a planilha: `cd revisao-literatura/scripts && python classificar_wos.py ../dados/wos-2026-11-12-savedrecs.bib ../dados/wos-2026-11-12-triagem.csv`
 
@@ -169,6 +175,7 @@ Na planilha, preencher `decisao_triagem` (Incluir / Excluir / Dúvida), `criteri
 
 ## 6. Próximos passos
 
+- [x] Priorização por relevância e impacto (`triagem-impacto.md`) e obtenção das versões finais: 105 de 112 artigos A/B (`dados/catalogo-pdfs.csv`).
 - [ ] Triagem por título e resumo dos 297 registros (dois revisores, se possível; Rayyan ou ASReview aceitam o `.bib`).
 - [ ] Busca complementar com string equivalente em Scopus, ACM DL, IEEE Xplore e arXiv.
 - [ ] Leitura completa dos incluídos e extração de dados.

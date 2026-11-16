@@ -3,7 +3,7 @@
 > Fonte: Edital PPCA nº 05/2026, de 20/10/2026. Resultados e comunicados saem em <http://ppca.unb.br>.
 > Contato da coordenação: mladeira@unb.br.
 > Planilha de acompanhamento (mesma lista, com dias restantes): <https://claude.ai/artifact/TF7wnZYZny8u8mTbAZAy8d>
-> Última atualização: 2026-11-12 (documentos enviados na página de inscrição)
+> Última atualização: 2026-11-12 (documentos enviados; taxa resolvida)
 
 Legenda: **[E]** = prazo do edital · **[M]** = meta interna (sugerida para ter margem).
 
@@ -19,16 +19,16 @@ Legenda: **[E]** = prazo do edital · **[M]** = meta interna (sugerida para ter 
 
 - [x] **12/11 [M]** — Confirmar se sou do quadro permanente da UnB. ✅ Confirmado em 11/11: **sou do quadro permanente** → isenção da taxa e vaga "UnB". *(2.3; 3.6.8; 3.10)*
 - [x] **16/11 até 12h [E]** — Pedir isenção da taxa por e-mail (solicitação circunstanciada) a mladeira@unb.br, com comprovante de vínculo. ✅ Enviado em 11/11 — aguardando resultado (17/11). *(3.6.8.2; 7.1)*
-- [ ] **17/11 [E]** — Conferir resultado provisório da isenção. Recurso em 18–19/11 (até 18h de 19/11). *(7.1; 8.1)*
-- [ ] **23/11 [E]** — Conferir resultado final da isenção.
-- [ ] **04/12 [M]** — Só se a isenção for negada: pagar GRU de R$ 850,00 (UG 154040, gestão 15257, código 28838-1, **referência 4410** + identificação do candidato) pelo PagTesouro ou daf.unb.br/pagunb. Guardar o comprovante. *(3.6.7)*
+- [x] **17/11 [E]** — Conferir resultado provisório da isenção. Recurso em 18–19/11 (até 18h de 19/11). *(7.1; 8.1)* ✅ Não se aplica: taxa de inscrição resolvida em 12/11.
+- [x] **23/11 [E]** — Conferir resultado final da isenção. ✅ Não se aplica: taxa resolvida.
+- [x] **04/12 [M]** — Só se a isenção for negada: pagar GRU de R$ 850,00 (UG 154040, gestão 15257, código 28838-1, **referência 4410** + identificação do candidato) pelo PagTesouro ou daf.unb.br/pagunb. Guardar o comprovante. *(3.6.7)* ✅ Não se aplica: taxa resolvida.
 
 ## 2. Documentos
 
 - [x] **14/11 [M]** — Definir o eixo da linha de Cibersegurança. ✅ Decidido em 11/11: **Ciência dos Dados**. Usar o mesmo eixo na ficha (Anexo I), na capa do pré-projeto e na tabela Lattes (Anexo V). *(3.5.1; 4.2.2.1)*
 - [ ] **14/11 [M]** — Pedir 2 cartas de recomendação (potencial acadêmico e profissional). Os recomendantes enviam **direto** a mladeira@unb.br; combinar envio até ~01/12. *(3.6.15)*
-- [ ] **18/11 [M]** — Pedir carta de liberação à chefia (Anexo II): papel timbrado, nome e cargo legíveis, **CNPJ**, liberação às sextas e sábados por 24 meses e **aprovação do tema/título do pré-projeto**. *(3.6.14)*
-  - [x] Abrir processo no SEI com despacho ao Diretor da STI pedindo a autorização (despacho redigido em 11/11). ✅ Processo encaminhado em 12/11 ao Diretor da STI (Marcelo Monte Karam); aguardando assinatura.
+- [ ] **18/11 [M]** — ⏳ Aguardando assinatura — Pedir carta de liberação à chefia (Anexo II): papel timbrado, nome e cargo legíveis, **CNPJ**, liberação às sextas e sábados por 24 meses e **aprovação do tema/título do pré-projeto**. *(3.6.14)*
+  - [x] Processo no SEI encaminhado em 12/11 ao Diretor da STI (Marcelo Monte Karam), pedindo a autorização e a carta de liberação e aprovação do tema.
 - [x] **21/11 [M]** — Autenticar cópias coloridas, frente e verso, de diplomas e históricos (graduação, especialização, mestrado) no órgão de gestão de pessoas. A autenticação dispensa os originais na matrícula. *(3.6.2; 3.6.3; 3.8.1)* ✅ Formação acadêmica enviada na inscrição em 12/11.
 - [x] **21/11 [M]** — Digitalizar RG, CPF, reservista e quitação eleitoral (coloridos, legíveis, frente e verso). *(3.6.6)* ✅ Dados pessoais enviados na inscrição em 12/11.
 - [x] **21/11 [M]** — Comprovante de proficiência em inglês **ou** declaração de que apresentará certificado até o fim do 4º semestre. *(3.6.9)* ✅ Enviado na inscrição em 12/11.
