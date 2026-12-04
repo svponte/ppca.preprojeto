@@ -9,7 +9,7 @@
 | Item | Definição | Desde | Onde precisa aparecer |
 |---|---|---|---|
 | Edital | Edital PPCA nº 05/2026 — Doutorado Profissional em Computação Aplicada, 1º período letivo de 2027 | 11/11/2026 | — |
-| Título provisório do pré-projeto | **LLM auto-hospedado para AIOps em administração de bancos de dados** | 11/11/2026 | Capa do pré-projeto; Ficha de Inscrição (Anexo I); carta de liberação (Anexo II); despacho do SEI |
+| Título do pré-projeto | **Controle de acesso refinado e auditável em assistentes LLM auto-hospedados com RAG: um estudo de caso em administração de bancos de dados** (o título anterior, "LLM auto-hospedado para AIOps em administração de bancos de dados", consta na Ficha de Inscrição e na carta de liberação já enviadas; o tema é o mesmo) | 04/12/2026 | Capa do pré-projeto; Texto de Apresentação |
 | Linha de pesquisa | Cibersegurança | 11/11/2026 | — |
 | Eixo | **Ciência dos Dados** | 11/11/2026 | Ficha de Inscrição (Anexo I); capa do pré-projeto; Tabela de Pontuação do Lattes (Anexo V) |
 | Tipo de vaga | **UnB** (servidor do quadro permanente, item 2.3) | 11/11/2026 | Ficha de Inscrição (Anexo I) |
@@ -27,3 +27,4 @@
 - **11/11/2026** — Definida a regra: todas as citações devem ter suas fontes verificadas antes de serem utilizadas.
 - **11/11/2026** — Verificadas na fonte as 9 referências da minuta v2 (todas confirmadas; entradas completadas com páginas e DOI). A minuta v1 não tem referências.
 - **04/12/2026**: definida a regra de não usar o travessão (—) nos textos da candidatura.
+- **04/12/2026**: adotado o novo título do pré-projeto, com foco em controle de acesso; mantido o tema aprovado na carta de liberação. Gerada a versão 1 do pré-projeto e do Texto de Apresentação em `candidatura/`.

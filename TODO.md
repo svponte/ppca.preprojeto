@@ -3,7 +3,7 @@
 > Fonte: Edital PPCA nº 05/2026, de 20/10/2026. Resultados e comunicados saem em <http://ppca.unb.br>.
 > Contato da coordenação: mladeira@unb.br.
 > Planilha de acompanhamento (mesma lista, com dias restantes): <https://claude.ai/artifact/TF7wnZYZny8u8mTbAZAy8d>
-> Última atualização: 2026-12-04 (revisão de pendências)
+> Última atualização: 2026-12-04 (isenção da taxa concedida)
 
 Legenda: **[E]** = prazo do edital · **[M]** = meta interna (sugerida para ter margem).
 
@@ -19,9 +19,9 @@ Legenda: **[E]** = prazo do edital · **[M]** = meta interna (sugerida para ter 
 
 - [x] **12/11 [M]** — Confirmar se sou do quadro permanente da UnB. ✅ Confirmado em 11/11: **sou do quadro permanente** → isenção da taxa e vaga "UnB". *(2.3; 3.6.8; 3.10)*
 - [x] **16/11 até 12h [E]** — Pedir isenção da taxa por e-mail (solicitação circunstanciada) a mladeira@unb.br, com comprovante de vínculo. ✅ Enviado em 11/11 — aguardando resultado (17/11). *(3.6.8.2; 7.1)*
-- [ ] **17/11 [E]** — Conferir resultado provisório da isenção. Recurso em 18–19/11 (até 18h de 19/11). *(7.1; 8.1)*
-- [ ] **23/11 [E]** — Conferir resultado final da isenção.
-- [ ] **04/12 [M]** — Só se a isenção for negada: pagar GRU de R$ 850,00 (UG 154040, gestão 15257, código 28838-1, **referência 4410** + identificação do candidato) pelo PagTesouro ou daf.unb.br/pagunb. Guardar o comprovante. *(3.6.7)*
+- [x] **17/11 [E]** — Conferir resultado provisório da isenção. Recurso em 18–19/11 (até 18h de 19/11). *(7.1; 8.1)*
+- [x] **23/11 [E]** — Conferir resultado final da isenção. ✅ **Isenção concedida** (registrado em 04/12).
+- [x] ~~**04/12 [M]** — Só se a isenção for negada: pagar GRU de R$ 850,00 (UG 154040, gestão 15257, código 28838-1, **referência 4410** + identificação do candidato) pelo PagTesouro ou daf.unb.br/pagunb. Guardar o comprovante. *(3.6.7)*~~ Não se aplica: isenção concedida.
 
 ## 2. Documentos
 
@@ -35,7 +35,7 @@ Legenda: **[E]** = prazo do edital · **[M]** = meta interna (sugerida para ter 
 
 ## 3. Pré-projeto e Texto de Apresentação
 
-- [ ] **28/11 [M]** — Pré-projeto, versão completa, com as seções exigidas: Título; Introdução (eixo, contexto, questão de pesquisa, **detalhamento das falhas de segurança**); Justificativa; Contribuição Esperada; Hipótese; Objetivos; Revisão da Literatura; Metodologia; Plano de Trabalho; Referências. *(3.6.4; 4.2.2)*
+- [ ] **28/11 [M]** — Pré-projeto, versão completa, com as seções exigidas: Título; Introdução (eixo, contexto, questão de pesquisa, **detalhamento das falhas de segurança**); Justificativa; Contribuição Esperada; Hipótese; Objetivos; Revisão da Literatura; Metodologia; Plano de Trabalho; Referências. *(3.6.4; 4.2.2)* Versão 1 gerada em 04/12 em `candidatura/` (11 páginas com a capa); falta revisão do candidato.
   - [ ] Ajustar o enquadramento deste repositório (AIOps/RAG) ao eixo Ciência dos Dados da linha de Cibersegurança.
 - [ ] **03/12 [M]** — Revisar pelos critérios do Anexo IV e formatar: **8 a 12 páginas**, A4, Times New Roman 12, espaçamento 1,5; capa com nome, título e eixo. *(4.2.2.1; 5.1.2)*
 
@@ -48,12 +48,12 @@ Legenda: **[E]** = prazo do edital · **[M]** = meta interna (sugerida para ter 
   | Atualidade e relevância da revisão da literatura | 15 |
   | Impacto científico/tecnológico/inovação | 10 |
 
-- [ ] **01/12 [M]** — Texto de Apresentação de Candidatura (Anexo III): **até 4 páginas**, A4, Times 12, espaçamento 1,5. Tópicos: trajetória e motivação; relação formação/experiência × pré-projeto; problema e justificativa; questão de pesquisa; hipótese; contribuição esperada. *(3.6.13)*
+- [ ] **01/12 [M]** — Texto de Apresentação de Candidatura (Anexo III): **até 4 páginas**, A4, Times 12, espaçamento 1,5. Tópicos: trajetória e motivação; relação formação/experiência × pré-projeto; problema e justificativa; questão de pesquisa; hipótese; contribuição esperada. *(3.6.13)* Versão 1 gerada em 04/12 em `candidatura/` (3 páginas); completar os trechos marcados [CONFIRMAR]/[REVISAR]. O portal não tem campo próprio: e-mail à coordenação redigido em 04/12.
 
 ## 4. Currículo Lattes
 
 - [x] **28/11 [M]** — Atualizar o Lattes. Conta só o que for dos últimos 10 anos; frações de 6 meses ou mais contam como 1 ano. *(5.1.3.2)* ✅ Atualizado e enviado em 12/11.
-- [ ] **01/12 [M]** — Reunir comprovantes de **todos** os itens: item sem comprovante não pontua. *(5.1.3.3)*
+- [x] **01/12 [M]** — Reunir comprovantes de **todos** os itens: item sem comprovante não pontua. *(5.1.3.3)* ✅ Comprovantes do Lattes enviados (registrado em 04/12).
 - [x] **03/12 [M]** — Preencher a Tabela de Pontuação (Anexo V). A comissão **não reclassifica**: item no campo errado perde os pontos. Tetos: formação 20, complementar 30, produção 30, atuação 20. *(3.6.5.1; 5.1.3.4)* ✅ Enviada em 12/11: 49 pontos.
 
 ## 5. Submissão
