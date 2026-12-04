@@ -3,7 +3,7 @@
 > Fonte: Edital PPCA nº 05/2026, de 20/10/2026. Resultados e comunicados saem em <http://ppca.unb.br>.
 > Contato da coordenação: mladeira@unb.br.
 > Planilha de acompanhamento (mesma lista, com dias restantes): <https://claude.ai/artifact/TF7wnZYZny8u8mTbAZAy8d>
-> Última atualização: 2026-12-04 (isenção da taxa concedida)
+> Última atualização: 2026-11-19 (cartas de recomendação pedidas)
 
 Legenda: **[E]** = prazo do edital · **[M]** = meta interna (sugerida para ter margem).
 
@@ -19,23 +19,23 @@ Legenda: **[E]** = prazo do edital · **[M]** = meta interna (sugerida para ter 
 
 - [x] **12/11 [M]** — Confirmar se sou do quadro permanente da UnB. ✅ Confirmado em 11/11: **sou do quadro permanente** → isenção da taxa e vaga "UnB". *(2.3; 3.6.8; 3.10)*
 - [x] **16/11 até 12h [E]** — Pedir isenção da taxa por e-mail (solicitação circunstanciada) a mladeira@unb.br, com comprovante de vínculo. ✅ Enviado em 11/11 — aguardando resultado (17/11). *(3.6.8.2; 7.1)*
-- [x] **17/11 [E]** — Conferir resultado provisório da isenção. Recurso em 18–19/11 (até 18h de 19/11). *(7.1; 8.1)*
-- [x] **23/11 [E]** — Conferir resultado final da isenção. ✅ **Isenção concedida** (registrado em 04/12).
-- [x] ~~**04/12 [M]** — Só se a isenção for negada: pagar GRU de R$ 850,00 (UG 154040, gestão 15257, código 28838-1, **referência 4410** + identificação do candidato) pelo PagTesouro ou daf.unb.br/pagunb. Guardar o comprovante. *(3.6.7)*~~ Não se aplica: isenção concedida.
+- [x] **17/11 [E]** — Conferir resultado provisório da isenção. Recurso em 18–19/11 (até 18h de 19/11). *(7.1; 8.1)* ✅ Não se aplica: taxa de inscrição resolvida em 12/11.
+- [x] **23/11 [E]** — Conferir resultado final da isenção. ✅ Não se aplica: taxa resolvida.
+- [x] **04/12 [M]** — Só se a isenção for negada: pagar GRU de R$ 850,00 (UG 154040, gestão 15257, código 28838-1, **referência 4410** + identificação do candidato) pelo PagTesouro ou daf.unb.br/pagunb. Guardar o comprovante. *(3.6.7)* ✅ Não se aplica: taxa resolvida.
 
 ## 2. Documentos
 
 - [x] **14/11 [M]** — Definir o eixo da linha de Cibersegurança. ✅ Decidido em 11/11: **Ciência dos Dados**. Usar o mesmo eixo na ficha (Anexo I), na capa do pré-projeto e na tabela Lattes (Anexo V). *(3.5.1; 4.2.2.1)*
-- [ ] **14/11 [M]** — Pedir 2 cartas de recomendação (potencial acadêmico e profissional). Os recomendantes enviam **direto** a mladeira@unb.br; combinar envio até ~01/12. *(3.6.15)* Pedidas em nov./2026 a Marcelo Karam e Andrei; falta confirmar o envio (ver item de 05/12).
-- [x] **18/11 [M]** — Pedir carta de liberação à chefia (Anexo II): papel timbrado, nome e cargo legíveis, **CNPJ**, liberação às sextas e sábados por 24 meses e **aprovação do tema/título do pré-projeto**. *(3.6.14)* ✅ Assinada e anexada ao formulário de inscrição em 16/11.
-  - [x] Abrir processo no SEI com despacho ao Diretor da STI pedindo a autorização (despacho redigido em 11/11). ✅ Processo encaminhado em 12/11 ao Diretor da STI (Marcelo Monte Karam); carta assinada em 16/11.
+- [x] **14/11 [M]** — Pedir 2 cartas de recomendação (potencial acadêmico e profissional). Os recomendantes enviam **direto** a mladeira@unb.br; combinar envio até ~01/12. *(3.6.15)* ✅ Pedidas ao Karam e ao Andrei (até 19/11); aguardando o envio deles.
+- [ ] **18/11 [M]** — ⏳ Aguardando assinatura — Pedir carta de liberação à chefia (Anexo II): papel timbrado, nome e cargo legíveis, **CNPJ**, liberação às sextas e sábados por 24 meses e **aprovação do tema/título do pré-projeto**. *(3.6.14)*
+  - [x] Processo no SEI encaminhado em 12/11 ao Diretor da STI (Marcelo Monte Karam), pedindo a autorização e a carta de liberação e aprovação do tema.
 - [x] **21/11 [M]** — Autenticar cópias coloridas, frente e verso, de diplomas e históricos (graduação, especialização, mestrado) no órgão de gestão de pessoas. A autenticação dispensa os originais na matrícula. *(3.6.2; 3.6.3; 3.8.1)* ✅ Formação acadêmica enviada na inscrição em 12/11.
 - [x] **21/11 [M]** — Digitalizar RG, CPF, reservista e quitação eleitoral (coloridos, legíveis, frente e verso). *(3.6.6)* ✅ Dados pessoais enviados na inscrição em 12/11.
 - [x] **21/11 [M]** — Comprovante de proficiência em inglês **ou** declaração de que apresentará certificado até o fim do 4º semestre. *(3.6.9)* ✅ Enviado na inscrição em 12/11.
 
 ## 3. Pré-projeto e Texto de Apresentação
 
-- [ ] **28/11 [M]** — Pré-projeto, versão completa, com as seções exigidas: Título; Introdução (eixo, contexto, questão de pesquisa, **detalhamento das falhas de segurança**); Justificativa; Contribuição Esperada; Hipótese; Objetivos; Revisão da Literatura; Metodologia; Plano de Trabalho; Referências. *(3.6.4; 4.2.2)* Versão 1 gerada em 04/12 em `candidatura/` (11 páginas com a capa); falta revisão do candidato.
+- [ ] **28/11 [M]** — Pré-projeto, versão completa, com as seções exigidas: Título; Introdução (eixo, contexto, questão de pesquisa, **detalhamento das falhas de segurança**); Justificativa; Contribuição Esperada; Hipótese; Objetivos; Revisão da Literatura; Metodologia; Plano de Trabalho; Referências. *(3.6.4; 4.2.2)*
   - [ ] Ajustar o enquadramento deste repositório (AIOps/RAG) ao eixo Ciência dos Dados da linha de Cibersegurança.
 - [ ] **03/12 [M]** — Revisar pelos critérios do Anexo IV e formatar: **8 a 12 páginas**, A4, Times New Roman 12, espaçamento 1,5; capa com nome, título e eixo. *(4.2.2.1; 5.1.2)*
 
@@ -48,22 +48,22 @@ Legenda: **[E]** = prazo do edital · **[M]** = meta interna (sugerida para ter 
   | Atualidade e relevância da revisão da literatura | 15 |
   | Impacto científico/tecnológico/inovação | 10 |
 
-- [ ] **01/12 [M]** — Texto de Apresentação de Candidatura (Anexo III): **até 4 páginas**, A4, Times 12, espaçamento 1,5. Tópicos: trajetória e motivação; relação formação/experiência × pré-projeto; problema e justificativa; questão de pesquisa; hipótese; contribuição esperada. *(3.6.13)* Versão 1 gerada em 04/12 em `candidatura/` (3 páginas); completar os trechos marcados [CONFIRMAR]/[REVISAR]. O portal não tem campo próprio: e-mail à coordenação redigido em 04/12.
+- [ ] **01/12 [M]** — Texto de Apresentação de Candidatura (Anexo III): **até 4 páginas**, A4, Times 12, espaçamento 1,5. Tópicos: trajetória e motivação; relação formação/experiência × pré-projeto; problema e justificativa; questão de pesquisa; hipótese; contribuição esperada. *(3.6.13)*
 
 ## 4. Currículo Lattes
 
 - [x] **28/11 [M]** — Atualizar o Lattes. Conta só o que for dos últimos 10 anos; frações de 6 meses ou mais contam como 1 ano. *(5.1.3.2)* ✅ Atualizado e enviado em 12/11.
-- [x] **01/12 [M]** — Reunir comprovantes de **todos** os itens: item sem comprovante não pontua. *(5.1.3.3)* ✅ Comprovantes do Lattes enviados (registrado em 04/12).
+- [ ] **01/12 [M]** — Reunir comprovantes de **todos** os itens: item sem comprovante não pontua. *(5.1.3.3)*
 - [x] **03/12 [M]** — Preencher a Tabela de Pontuação (Anexo V). A comissão **não reclassifica**: item no campo errado perde os pontos. Tetos: formação 20, complementar 30, produção 30, atuação 20. *(3.6.5.1; 5.1.3.4)* ✅ Enviada em 12/11: 49 pontos.
+  - [ ] **Refeita em 04/12: 53 pontos** (formação 20, complementar 28 com 12 disciplinas do mestrado + 2 de aluno especial PPCA0056 e PPCA0051, produção 5, atuação 0). Arquivo em `candidatura/Anexo_V_Tabela_Lattes_Samuel_Ponte.pdf`: substituir no portal pelo botão "alterar" e anexar o histórico de aluno especial.
 
 ## 5. Submissão
 
 - [x] **04/12 [M]** — Preencher, assinar e digitalizar a Ficha de Inscrição (Anexo I), marcando eixo **Ciência dos Dados** e vaga **UnB**. *(3.6.1; 3.10)* ✅ Enviada em 12/11.
-- [ ] **05/12 [M]** — Confirmar com a coordenação que as 2 cartas de recomendação chegaram (o portal pede envio para mladeira@unb.br e para "ppca.unb.br", provavelmente ppca@unb.br: avisar os recomendantes); ter a carta de liberação assinada em PDF.
+- [ ] **05/12 [M]** — Confirmar com a coordenação que as 2 cartas de recomendação chegaram; ter a carta de liberação assinada em PDF.
 - [ ] **05/12 [M]** — Revisar todos os PDFs: legíveis, coloridos, frente e verso, orientação correta. *(3.5.1; 3.6.16)*
 - [ ] **06/12 [M] · limite 08/12 às 23h55 [E]** — Inscrição on-line em <https://inscricaoposgraduacao.unb.br/>. *(3.1)*
-  - ⚠️ **Só clicar em "confirmar dados" depois de anexar todos os documentos**: após a confirmação não é possível alterar nada. Até lá, usar "salvar". Ver `edital/orientacoes-portal-inscricao.md`.
-  - Em 12/11 já enviados: ficha, dados pessoais, contatos e dados profissionais, formação acadêmica, Lattes, tabela do Lattes, proficiência em inglês, taxa de inscrição. Carta de liberação anexada em 16/11. Faltam: pré-projeto e Texto de Apresentação.
+  - Em 12/11 já enviados: ficha, dados pessoais, contatos e dados profissionais, formação acadêmica, Lattes, tabela do Lattes, proficiência em inglês, taxa de inscrição. Faltam: pré-projeto, Texto de Apresentação, carta de liberação.
 
 ## 6. Homologação
 

@@ -39,7 +39,7 @@ function table(header, rows, widths) {
     margins: { top: 40, bottom: 40, left: 80, right: 80 },
     children: [new Paragraph({ spacing: { line: 240, before: 0, after: 0 },
       alignment: head ? AlignmentType.CENTER : AlignmentType.LEFT,
-      children: runs(txt, { font: FONT, size: 20, bold: head || undefined }) })],
+      children: runs(txt, head ? { font: FONT, size: 20, bold: true } : { font: FONT, size: 20 }) })],
   });
   return new Table({
     width: { size: total, type: WidthType.DXA }, columnWidths: widths,
