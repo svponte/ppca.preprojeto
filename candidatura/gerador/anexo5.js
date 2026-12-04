@@ -42,16 +42,16 @@ const body = [
   ['caption', '**Formação Complementar (MÁXIMO: 30 pontos)**'],
   ['table', H, [
     ['**Cursos técnicos:** não pontuados', '0', ''],
-    ['**Disciplinas cursadas com aprovação no PPCA (2 pontos cada):** 14 disciplinas, discriminadas abaixo', '28', ''],
+    ['**Disciplinas cursadas com aprovação no PPCA (2 pontos cada):** 14 disciplinas, sendo 12 como aluno regular do mestrado (2021 e 2022) e 2 como aluno especial (2026), discriminadas abaixo', '28', ''],
     ['**Certificações:** não pontuadas', '0', ''],
     ['**Estágios sanduíches ou visitas técnicas:** não pontuados', '0', ''],
     ['**Subtotal (máximo 30)**', '**28**', ''],
   ], W],
   ['caption', 'Disciplinas cursadas com aprovação no PPCA'],
   ['table', ['Código', 'Disciplina', 'Período', 'CH', 'Menção', 'Pontos'], [
-    ...mestrado.map(([c, n, p, m]) => [c, n + ' (mestrado)', p, '30 h', m, '2']),
+    ...mestrado.map(([c, n, p, m]) => [c, n + ' (aluno regular, mestrado)', p, '30 h', m, '2']),
     ...especial.map(([c, n, p, m]) => [c, n + ' (aluno especial)', p, '60 h', m, '2']),
-    ['', '**Total: 14 disciplinas, 480 h**', '', '', '', '**28**'],
+    ['', '**Total: 14 disciplinas (12 como aluno regular, 2 como aluno especial), 480 h**', '', '', '', '**28**'],
   ], [1100, TEXT_W - 1100 - 1400 - 700 - 900 - 800, 1400, 700, 900, 800]],
 
   ['caption', '**Produção técnica e científica (MÁXIMO: 30 pontos)**'],

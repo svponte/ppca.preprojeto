@@ -13,3 +13,6 @@ __pycache__/
 !.vscode/extensions.json
 artigos/
 temp/
+
+# documentos pessoais da candidatura (CPF, RG, data de nascimento): ficam só na máquina local
+candidatura/comprovantes/
