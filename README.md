@@ -42,6 +42,7 @@ ppca.preprojeto/
 ├── CLAUDE.md / AGENTS.md             ← instruções para Claude Code e Codex
 ├── TODO.md                           ← tarefas da seleção (Edital PPCA nº 05/2026)
 ├── DEFINICOES.md                     ← decisões da candidatura (título, eixo, vaga)
+├── edital/                           ← Edital PPCA nº 05/2026 (Doutorado Profissional, 2027/1)
 ├── revisao-literatura/               ← protocolo da revisão sistemática, busca no WoS e planilha de triagem
 ├── docs/
 │   ├── 01-arquitetura.md             ← arquitetura completa e microsserviços
