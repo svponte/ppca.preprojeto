@@ -59,9 +59,10 @@ Legenda: **[E]** = prazo do edital · **[M]** = meta interna (sugerida para ter 
 ## 5. Submissão
 
 - [x] **04/12 [M]** — Preencher, assinar e digitalizar a Ficha de Inscrição (Anexo I), marcando eixo **Ciência dos Dados** e vaga **UnB**. *(3.6.1; 3.10)* ✅ Enviada em 12/11.
-- [ ] **05/12 [M]** — Confirmar com a coordenação que as 2 cartas de recomendação chegaram; ter a carta de liberação assinada em PDF.
+- [ ] **05/12 [M]** — Confirmar com a coordenação que as 2 cartas de recomendação chegaram (o portal pede envio para mladeira@unb.br e para "ppca.unb.br", provavelmente ppca@unb.br: avisar os recomendantes); ter a carta de liberação assinada em PDF.
 - [ ] **05/12 [M]** — Revisar todos os PDFs: legíveis, coloridos, frente e verso, orientação correta. *(3.5.1; 3.6.16)*
 - [ ] **06/12 [M] · limite 08/12 às 23h55 [E]** — Inscrição on-line em <https://inscricaoposgraduacao.unb.br/>. *(3.1)*
+  - ⚠️ **Só clicar em "confirmar dados" depois de anexar todos os documentos**: após a confirmação não é possível alterar nada. Até lá, usar "salvar". Ver `edital/orientacoes-portal-inscricao.md`.
   - Em 12/11 já enviados: ficha, dados pessoais, contatos e dados profissionais, formação acadêmica, Lattes, tabela do Lattes, proficiência em inglês, taxa de inscrição. Carta de liberação anexada em 16/11. Faltam: pré-projeto e Texto de Apresentação.
 
 ## 6. Homologação
