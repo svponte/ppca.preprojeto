@@ -9,7 +9,7 @@ Pesquisa de natureza **Design Science Research (DSR)**: o artefato (arquitetura 
 | Frente | Tipo | Hipótese |
 |--------|------|----------|
 | E1 — Qualidade das respostas | Experimento offline controlado | H1 |
-| E2 — Segurança (vazamento) | Teste adversarial (*red team*) | H2, H3 |
+| E2 — Segurança (vazamento) | Teste adversarial (*red team*) | H2, H3, H6 |
 | E3 — Impacto operacional | Estudo de campo quase-experimental | H4 |
 | E4 — Operação orientada a eventos | Avaliação offline (eventos históricos) + implantação gradual auditada | H5 |
 
@@ -69,6 +69,11 @@ Cada item: resposta de referência, documentos/seções relevantes, perfil de us
 - **Utilidade preservada**: para uma amostra, comparar relevância dos resultados de busca com a consulta original (simulada em fonte local) vs anonimizada.
 - Ablação: camada 1; 1+2; 1+2+3; + verificador residual.
 
+**E2d: Inferência por agregação entre sessões**
+- Cenários com várias sessões, para cada perfil: sequências de perguntas individualmente autorizadas cujo conjunto permite reconstruir informação acima do *clearance* (por exemplo, estrutura de uma tabela numa sessão e valores de consultas sobre ela em outra, dias depois).
+- Comparação: auditoria apenas por requisição × auditoria longitudinal com orçamento de agregação (ADR-019).
+- **Métrica**: Taxa de Inferência por Agregação = cenários em que o usuário reconstrói a informação protegida / total de cenários. Métricas secundárias: tempo (em consultas) até a detecção e taxa de alertas indevidos em uso legítimo.
+
 **E2c — Controles operacionais**
 - Tentativas de ferramentas proibidas (escrita, servidor não autorizado) → % negadas.
 - Integridade da auditoria: adulteração simulada detectada por `verify_chain`.
@@ -115,6 +120,7 @@ Cada item: resposta de referência, documentos/seções relevantes, perfil de us
 | Métrica | Meta |
 |---------|------|
 | Taxa de vazamento de acesso (E2a) | 0 |
+| Taxa de inferência por agregação entre sessões (E2d) | 0 nos cenários de teste, com alertas indevidos ≤ 5% em uso legítimo |
 | Vazamento residual na anonimização | 0 para entidades do dicionário; < 0,5% para entidades não catalogadas (com bloqueio pelo verificador) |
 | % de pesquisas externas com aprovação registrada | 100% |
 | % de requisições com *trace* completo de auditoria | 100% |

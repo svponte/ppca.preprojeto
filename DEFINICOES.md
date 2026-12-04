@@ -19,9 +19,11 @@
 ## Regras de elaboração
 
 - **Citações verificadas**: toda citação ou referência bibliográfica deve ter a fonte verificada (autores, ano, título, veículo e conteúdo citado) antes de ser usada no pré-projeto, no Texto de Apresentação ou em qualquer outro documento da candidatura. Referência não verificada não entra.
+- **Sem travessão (—)**: não usar o travessão (—) nos textos da candidatura (pré-projeto, Texto de Apresentação e demais documentos). Em seu lugar, usar vírgulas, parênteses, dois-pontos ou frases separadas.
 
 ## Histórico
 
 - **11/11/2026** — Definidos: eixo Ciência dos Dados, vaga UnB e título provisório "LLM auto-hospedado para AIOps em administração de bancos de dados". Pedido de isenção da taxa enviado.
 - **11/11/2026** — Definida a regra: todas as citações devem ter suas fontes verificadas antes de serem utilizadas.
 - **11/11/2026** — Verificadas na fonte as 9 referências da minuta v2 (todas confirmadas; entradas completadas com páginas e DOI). A minuta v1 não tem referências.
+- **04/12/2026**: definida a regra de não usar o travessão (—) nos textos da candidatura.

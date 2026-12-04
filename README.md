@@ -30,6 +30,7 @@ Palavras-chave: AIOps; LLM de pesos abertos; RAG; agentes com ferramentas; admin
 | H3 | A anonimização em camadas (regras determinísticas + NER + lista de entidades do inventário) permite pesquisa externa sem exposição de identificadores internos. | Taxa de vazamento em corpus sintético rotulado |
 | H4 | O ciclo de aprendizado contínuo (incidente → runbook → Git → índice) reduz o MTTR de incidentes recorrentes. | Estudo antes/depois em incidentes reais e simulados |
 | H5 | A triagem de eventos por modelo local pequeno, combinada com autonomia graduada (catálogo de runbooks, executor isolado, verificação pós-ação), reduz o tempo de resposta a eventos recorrentes sem ações indevidas. | Auditoria das triagens e execuções (doc 13), em DEV/HML antes de PROD |
+| H6 | A auditoria longitudinal por usuário, com orçamento de agregação por classe de sensibilidade, detecta ou bloqueia a reconstrução, em sessões distintas, de informação acima do privilégio, com baixa taxa de alertas indevidos. | Cenários adversariais com várias sessões (doc 10, E2d) |
 
 > **Metodologia**: *Design Science Research*. Os critérios de avaliação (exatidão, segurança, desempenho, custo operacional, aceitação pelos analistas) estão definidos; o protocolo experimental detalhado (conjuntos de teste, métricas exatas, limiares, modelos comparados) é preliminar e será fechado na qualificação (doc 10).
 
