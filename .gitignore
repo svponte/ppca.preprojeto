@@ -16,3 +16,9 @@ temp/
 
 # documentos pessoais da candidatura (CPF, RG, data de nascimento): ficam só na máquina local
 candidatura/comprovantes/
+
+# PDFs e EPUBs gerados a partir de um .docx da candidatura: o Word é a fonte, os derivados ficam só na máquina local
+candidatura/Pre-Projeto_Samuel_Ponte_PPCA_2027-1.pdf
+candidatura/Pre-Projeto_Samuel_Ponte_PPCA_2027-1.epub
+candidatura/Texto_Apresentacao_Anexo_III_Samuel_Ponte.pdf
+candidatura/Anexo_V_Tabela_Lattes_Samuel_Ponte.pdf

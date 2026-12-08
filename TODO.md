@@ -3,7 +3,7 @@
 > Fonte: Edital PPCA nº 05/2026, de 20/10/2026. Resultados e comunicados saem em <http://ppca.unb.br>.
 > Contato da coordenação: mladeira@unb.br.
 > Planilha de acompanhamento (mesma lista, com dias restantes): <https://claude.ai/artifact/TF7wnZYZny8u8mTbAZAy8d>
-> Última atualização: 2026-11-19 (cartas de recomendação pedidas)
+> Última atualização: 2026-12-07 (revisão de pendências para o prazo de 08/12)
 
 Legenda: **[E]** = prazo do edital · **[M]** = meta interna (sugerida para ter margem).
 
@@ -27,7 +27,7 @@ Legenda: **[E]** = prazo do edital · **[M]** = meta interna (sugerida para ter 
 
 - [x] **14/11 [M]** — Definir o eixo da linha de Cibersegurança. ✅ Decidido em 11/11: **Ciência dos Dados**. Usar o mesmo eixo na ficha (Anexo I), na capa do pré-projeto e na tabela Lattes (Anexo V). *(3.5.1; 4.2.2.1)*
 - [x] **14/11 [M]** — Pedir 2 cartas de recomendação (potencial acadêmico e profissional). Os recomendantes enviam **direto** a mladeira@unb.br; combinar envio até ~01/12. *(3.6.15)* ✅ Pedidas ao Karam e ao Andrei (até 19/11); aguardando o envio deles.
-- [ ] **18/11 [M]** — ⏳ Aguardando assinatura — Pedir carta de liberação à chefia (Anexo II): papel timbrado, nome e cargo legíveis, **CNPJ**, liberação às sextas e sábados por 24 meses e **aprovação do tema/título do pré-projeto**. *(3.6.14)*
+- [x] **18/11 [M]** — Pedir carta de liberação à chefia (Anexo II): papel timbrado, nome e cargo legíveis, **CNPJ**, liberação às sextas e sábados por 24 meses e **aprovação do tema/título do pré-projeto**. *(3.6.14)* ✅ Carta assinada e anexada em 16/11.
   - [x] Processo no SEI encaminhado em 12/11 ao Diretor da STI (Marcelo Monte Karam), pedindo a autorização e a carta de liberação e aprovação do tema.
 - [x] **21/11 [M]** — Autenticar cópias coloridas, frente e verso, de diplomas e históricos (graduação, especialização, mestrado) no órgão de gestão de pessoas. A autenticação dispensa os originais na matrícula. *(3.6.2; 3.6.3; 3.8.1)* ✅ Formação acadêmica enviada na inscrição em 12/11.
 - [x] **21/11 [M]** — Digitalizar RG, CPF, reservista e quitação eleitoral (coloridos, legíveis, frente e verso). *(3.6.6)* ✅ Dados pessoais enviados na inscrição em 12/11.
@@ -35,9 +35,9 @@ Legenda: **[E]** = prazo do edital · **[M]** = meta interna (sugerida para ter 
 
 ## 3. Pré-projeto e Texto de Apresentação
 
-- [ ] **28/11 [M]** — Pré-projeto, versão completa, com as seções exigidas: Título; Introdução (eixo, contexto, questão de pesquisa, **detalhamento das falhas de segurança**); Justificativa; Contribuição Esperada; Hipótese; Objetivos; Revisão da Literatura; Metodologia; Plano de Trabalho; Referências. *(3.6.4; 4.2.2)*
-  - [ ] Ajustar o enquadramento deste repositório (AIOps/RAG) ao eixo Ciência dos Dados da linha de Cibersegurança.
-- [ ] **03/12 [M]** — Revisar pelos critérios do Anexo IV e formatar: **8 a 12 páginas**, A4, Times New Roman 12, espaçamento 1,5; capa com nome, título e eixo. *(4.2.2.1; 5.1.2)*
+- [x] **28/11 [M]** — Pré-projeto, versão completa, com as seções exigidas: Título; Introdução (eixo, contexto, questão de pesquisa, **detalhamento das falhas de segurança**); Justificativa; Contribuição Esperada; Hipótese; Objetivos; Revisão da Literatura; Metodologia; Plano de Trabalho; Referências. *(3.6.4; 4.2.2)* ✅ Versão de entrega gerada em 05/12 em `candidatura/` (11 páginas). Falta a leitura final do candidato.
+  - [x] Ajustar o enquadramento deste repositório (AIOps/RAG) ao eixo Ciência dos Dados da linha de Cibersegurança. ✅ Enquadrado no eixo Ciência dos Dados, com foco em controle de acesso.
+- [x] **03/12 [M]** — Revisar pelos critérios do Anexo IV e formatar: **8 a 12 páginas**, A4, Times New Roman 12, espaçamento 1,5; capa com nome, título e eixo. *(4.2.2.1; 5.1.2)* ✅ Conferido em 05/12: seções do item 4.2.2, 11 páginas, capa, referências verificadas, sem travessões.
 
   | Critério (Anexo IV) | Pontos |
   |---|---|
@@ -48,12 +48,12 @@ Legenda: **[E]** = prazo do edital · **[M]** = meta interna (sugerida para ter 
   | Atualidade e relevância da revisão da literatura | 15 |
   | Impacto científico/tecnológico/inovação | 10 |
 
-- [ ] **01/12 [M]** — Texto de Apresentação de Candidatura (Anexo III): **até 4 páginas**, A4, Times 12, espaçamento 1,5. Tópicos: trajetória e motivação; relação formação/experiência × pré-projeto; problema e justificativa; questão de pesquisa; hipótese; contribuição esperada. *(3.6.13)*
+- [x] **01/12 [M]** — Texto de Apresentação de Candidatura (Anexo III): **até 4 páginas**, A4, Times 12, espaçamento 1,5. Tópicos: trajetória e motivação; relação formação/experiência × pré-projeto; problema e justificativa; questão de pesquisa; hipótese; contribuição esperada. *(3.6.13)* ✅ Versão de entrega gerada em 05/12 em `candidatura/` (3 páginas). Falta a leitura final do candidato.
 
 ## 4. Currículo Lattes
 
 - [x] **28/11 [M]** — Atualizar o Lattes. Conta só o que for dos últimos 10 anos; frações de 6 meses ou mais contam como 1 ano. *(5.1.3.2)* ✅ Atualizado e enviado em 12/11.
-- [ ] **01/12 [M]** — Reunir comprovantes de **todos** os itens: item sem comprovante não pontua. *(5.1.3.3)*
+- [x] **01/12 [M]** — Reunir comprovantes de **todos** os itens: item sem comprovante não pontua. *(5.1.3.3)* ✅ Comprovantes do Lattes enviados (04/12); histórico de aluno especial em `candidatura/comprovantes/`.
 - [x] **03/12 [M]** — Preencher a Tabela de Pontuação (Anexo V). A comissão **não reclassifica**: item no campo errado perde os pontos. Tetos: formação 20, complementar 30, produção 30, atuação 20. *(3.6.5.1; 5.1.3.4)* ✅ Enviada em 12/11: 49 pontos.
   - [ ] **Refeita em 04/12: 53 pontos** (formação 20, complementar 28 com 12 disciplinas do mestrado + 2 de aluno especial PPCA0056 e PPCA0051, produção 5, atuação 0). Arquivo em `candidatura/Anexo_V_Tabela_Lattes_Samuel_Ponte.pdf`: substituir no portal pelo botão "alterar" e anexar o histórico de aluno especial.
 
@@ -63,6 +63,11 @@ Legenda: **[E]** = prazo do edital · **[M]** = meta interna (sugerida para ter 
 - [ ] **05/12 [M]** — Confirmar com a coordenação que as 2 cartas de recomendação chegaram; ter a carta de liberação assinada em PDF.
 - [ ] **05/12 [M]** — Revisar todos os PDFs: legíveis, coloridos, frente e verso, orientação correta. *(3.5.1; 3.6.16)*
 - [ ] **06/12 [M] · limite 08/12 às 23h55 [E]** — Inscrição on-line em <https://inscricaoposgraduacao.unb.br/>. *(3.1)*
+  - [ ] Ler o pré-projeto e o Texto de Apresentação inteiros (vão em seu nome).
+  - [ ] Gerar os PDFs pelo Word (Times New Roman) e conferir: pré-projeto entre 8 e 12 páginas; Texto de Apresentação até 4.
+  - [ ] Substituir a Tabela do Lattes pela de 53 pontos, anexar o histórico de aluno especial e lançar PPCA0056 e PPCA0051 como cursos técnicos na aba Formação Complementar.
+  - [ ] Anexar o pré-projeto e o Texto de Apresentação (campo indicado pela coordenação ou junto ao PDF do pré-projeto).
+  - [ ] Só depois de tudo anexado: clicar em "confirmar dados" (depois disso não é possível alterar nada).
   - Em 12/11 já enviados: ficha, dados pessoais, contatos e dados profissionais, formação acadêmica, Lattes, tabela do Lattes, proficiência em inglês, taxa de inscrição. Faltam: pré-projeto, Texto de Apresentação, carta de liberação.
 
 ## 6. Homologação
