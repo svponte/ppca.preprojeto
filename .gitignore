@@ -18,7 +18,7 @@ temp/
 candidatura/comprovantes/
 
 # PDFs e EPUBs gerados a partir de um .docx da candidatura: o Word é a fonte, os derivados ficam só na máquina local
-candidatura/Pre-Projeto_Samuel_Ponte_PPCA_2027-1.pdf
-candidatura/Pre-Projeto_Samuel_Ponte_PPCA_2027-1.epub
-candidatura/Texto_Apresentacao_Anexo_III_Samuel_Ponte.pdf
-candidatura/Anexo_V_Tabela_Lattes_Samuel_Ponte.pdf
+candidatura/*.pdf
+candidatura/Pre-Projeto*.epub
+# arquivo criado por engano ao redirecionar para nul no Git Bash
+nul
